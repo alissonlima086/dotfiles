@@ -1,0 +1,13 @@
+# Logs
+*.log
+
+# Backups
+*.bak
+
+# Arquivos temporários
+*.tmp
+*.temp
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
