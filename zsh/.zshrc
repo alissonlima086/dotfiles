@@ -23,4 +23,4 @@ path=(
 )
 
 # Prompt
-PROMPT='[%n@%m %1~]%# '
+eval "$(starship init zsh)"
