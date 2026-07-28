@@ -14,23 +14,12 @@ if not (vim.uv or vim.loop).fs_stat(lazypath) then
 end
 vim.opt.rtp:prepend(lazypath)
 
--- Abre o Neo-tree automaticamente só quando um arquivo é aberto direto
--- (ex: `nvim main.go`) — se for só `nvim` sozinho, fica na dashboard normal.
-vim.api.nvim_create_autocmd("VimEnter", {
-  callback = function()
-    if vim.fn.argc() > 0 then
-      vim.schedule(function()
-        require("neo-tree.command").execute({ action = "show", position = "left" })
-      end)
-    end
-  end,
-})
-
 require("lazy").setup({
   spec = {
     -- add LazyVim and import its plugins
     { "LazyVim/LazyVim", import = "lazyvim.plugins" },
     -- LazyVim language extras must be imported before personal plugin specs.
+    { import = "lazyvim.plugins.extras.coding.blink" },
     { import = "lazyvim.plugins.extras.lang.java" },
     { import = "lazyvim.plugins.extras.lang.go" },
     { import = "lazyvim.plugins.extras.lang.yaml" },

@@ -26,5 +26,3 @@ vim.api.nvim_create_autocmd("FileType", {
   end,
 })
 
--- Abre o explorer de arquivos (Neo-tree) automaticamente ao iniciar, estilo VSCode:
--- veja lua/config/lazy.lua (precisa rodar antes de qualquer plugin carregar)

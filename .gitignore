@@ -11,3 +11,8 @@
 # Arquivos do sistema
 .DS_Store
 Thumbs.db
+
+# Secrets
+subtui/.config/subtui/credentials.toml
+
+

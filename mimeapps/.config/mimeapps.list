@@ -1,0 +1,43 @@
+[Default Applications]
+
+# Navegador
+text/html=waterfox.desktop
+application/xhtml+xml=waterfox.desktop
+x-scheme-handler/http=waterfox.desktop
+x-scheme-handler/https=waterfox.desktop
+x-scheme-handler/chrome=waterfox.desktop
+
+# Gerenciador de arquivos
+inode/directory=thunar.desktop
+
+# Terminal
+x-scheme-handler/terminal=kitty.desktop
+
+# Vídeos
+video/mp4=mpv.desktop
+video/x-matroska=mpv.desktop
+video/webm=mpv.desktop
+video/x-msvideo=mpv.desktop
+video/x-ms-wmv=mpv.desktop
+video/mpeg=mpv.desktop
+video/quicktime=mpv.desktop
+video/x-flv=mpv.desktop
+video/ogg=mpv.desktop
+video/3gpp=mpv.desktop
+video/3gpp2=mpv.desktop
+
+# Imagens
+image/jpeg=org.gnome.Loupe.desktop
+image/png=org.gnome.Loupe.desktop
+image/webp=org.gnome.Loupe.desktop
+image/gif=org.gnome.Loupe.desktop
+
+# Compactados
+application/zip=org.gnome.FileRoller.desktop
+application/x-7z-compressed=org.gnome.FileRoller.desktop
+application/x-rar=org.gnome.FileRoller.desktop
+application/x-tar=org.gnome.FileRoller.desktop
+application/x-xz=org.gnome.FileRoller.desktop
+
+# Discord
+x-scheme-handler/discord=vesktop.desktop
